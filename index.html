@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Reports on the development of Minute Wonders, starting with the graphics timeline.">
+  <title>Minute Wonders Reports</title>
+  <style>
+    :root {
+      color-scheme: light;
+      background: #f5f6f2;
+      color: #1b2822;
+      font: 100%/1.55 system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body { margin: 0; }
+
+    .shell {
+      width: min(72rem, calc(100% - 2 * clamp(1rem, 5vw, 4rem)));
+      margin-inline: auto;
+    }
+
+    .masthead {
+      border-bottom: 1px solid #33453c;
+      background: #14241d;
+      color: #e8eee7;
+    }
+
+    .brand {
+      margin: 0;
+      padding-block: 1rem;
+      font-size: .875rem;
+      font-weight: 700;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+
+    main { padding-block: clamp(2.5rem, 9vw, 6rem); }
+
+    h1, h2 {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-weight: 600;
+      letter-spacing: -.035em;
+      line-height: 1.05;
+    }
+
+    h1 { font-size: clamp(3rem, 9vw, 6rem); }
+
+    .reports {
+      display: grid;
+      gap: 1.5rem;
+      margin: clamp(1.75rem, 5vw, 3.25rem) 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .report {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      overflow: hidden;
+      border: 1px solid #d6ded6;
+      border-radius: .75rem;
+      background: #fff;
+    }
+
+    .cover {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #23382c;
+    }
+
+    .report-copy {
+      align-self: center;
+      padding: clamp(1.25rem, 4vw, 3rem);
+    }
+
+    h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
+
+    .summary {
+      max-width: 32ch;
+      margin: .875rem 0 1.5rem;
+      color: #485950;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .5rem 1rem;
+    }
+
+    .actions a {
+      display: inline-flex;
+      min-height: 2.75rem;
+      align-items: center;
+      border-radius: .3rem;
+      color: #174a35;
+      font-size: .9375rem;
+      font-weight: 650;
+      text-underline-offset: .22em;
+    }
+
+    .actions .primary {
+      padding: .5rem .875rem;
+      background: #174a35;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .actions .primary:hover { background: #0e3424; }
+    .actions a:focus-visible { outline: 3px solid #96601e; outline-offset: 4px; }
+
+    @media (max-width: 44rem) {
+      .report { grid-template-columns: minmax(0, 1fr); }
+      .cover { height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <p class="brand shell">Minute Wonders</p>
+  </header>
+  <main class="shell">
+    <h1>Reports</h1>
+    <ul class="reports" role="list">
+      <li>
+        <article class="report" aria-labelledby="graphics-timeline">
+          <img class="cover" src="./reports/graphics-timeline/preview.jpg" alt="">
+          <div class="report-copy">
+            <h2 id="graphics-timeline">Graphics timeline</h2>
+            <p class="summary">Follow the visual development of Minute Wonders through screenshots and milestones.</p>
+            <div class="actions">
+              <a class="primary" href="./reports/graphics-timeline/" aria-label="View timeline for Minute Wonders graphics">View timeline</a>
+              <a href="./reports/graphics-timeline/minute-wonders-graphics-timeline.pdf" aria-label="Presentation PDF for the graphics timeline">Presentation PDF</a>
+            </div>
+          </div>
+        </article>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
